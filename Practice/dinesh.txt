@@ -1,0 +1,8 @@
+Enter a number:10
+Traceback (most recent call last):
+  File "C:\Users\khare\OneDrive\Desktop\Practice\Problem10.py", line 2, in <module>
+    if num>0:
+       ^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+PS C:\Users\khare\OneDrive\Desktop\Practice> 
+
